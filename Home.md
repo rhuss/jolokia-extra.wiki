@@ -5,4 +5,4 @@ This repository will host various extensions to Jolokia, which are to specific o
 These are
 
 * JSR-77 extensions for a simplified access to JSR-77 compliant JEE Server (like WebSphere)
-* Health Checks for perfoming internally checks to provide a consolidated view of the system state
+* [[Health Checks]] for perfoming internally checks to provide a consolidated view of the system state
